@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한규만 | AI로 아이디어를 빠르게 만드는 사람</title>
+<meta name="description" content="AI로 아이디어를 빠르게 만드는 사람, 한규만. AI 타로카드와 교통 데이터 분석, 모빌리티 서비스 기획 프로젝트를 소개합니다.">
+<meta name="keywords" content="한규만, AI 프로토타이핑, AI 타로카드, 교통공학, 교통 데이터 분석, 모빌리티 서비스 기획, Figma">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="한규만 | AI로 아이디어를 빠르게 만드는 사람">
+<meta property="og:description" content="AI 타로카드부터 교통 데이터 분석과 모빌리티 서비스 기획까지, 한규만의 프로젝트를 만나보세요.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="한규만 | AI로 아이디어를 빠르게 만드는 사람">
+<meta name="twitter:description" content="AI 타로카드와 교통 데이터 분석, 모빌리티 서비스 기획 프로젝트 모음.">
+<style>
+:root{color-scheme:light;--paper:#f5f2e8;--ink:#202721;--muted:#50594e;--line:#c4cbbb;--green:#c7ed9d;--dark:#172a22;--ease:cubic-bezier(.22,1,.36,1);--step:clamp(3rem,8vw,8rem);font-family:system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.55}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #54823c;outline-offset:4px}.wrap{width:min(88%,76rem);margin:auto}.skip{position:absolute;top:.5rem;left:1rem;transform:translateY(-200%)}.skip:focus{transform:none;background:white;z-index:2}header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:1.15rem}.brand{font-weight:800;text-decoration:none}.brand::before{content:"";display:inline-block;width:.8em;height:.8em;background:#54823c;border-radius:50%;margin-right:.55em}nav{display:flex;gap:clamp(.8rem,3vw,2rem);flex-wrap:wrap}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+section{padding-block:var(--step)}h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1;letter-spacing:-.065em}h1{font-size:clamp(3rem,8.5vw,8.4rem)}h2{font-size:clamp(2.7rem,6vw,6rem)}h3{line-height:1.2}p{max-width:58ch}.label{font-size:.875rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700}.hero{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:5%;min-height:75svh}.copy>*+*{margin-top:1.4rem}.pill{display:inline-block;border:1px solid currentColor;border-radius:3rem;padding:.65rem 1.1rem;text-decoration:none}.pill:hover{background:var(--green)}.art{display:grid;place-items:center;aspect-ratio:1;border-radius:50% 50% 8% 8%;background:repeating-radial-gradient(ellipse at 50% 80%,transparent 0 14px,#9dcc8e33 15px 16px),var(--dark);position:relative;isolation:isolate}.art::before,.art::after{content:"";width:60%;aspect-ratio:1;border:1px solid #d6f3b7;position:absolute;border-radius:48% 52% 48% 52%;transform:rotate(var(--turn,35deg)) scaleX(.62)}.art::after{transform:rotate(-35deg) scaleX(.62)}.art span{width:28%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 30%,#f4ffcc,#87b260 58%,#3b5d39);box-shadow:0 0 4rem #bde58b55}
+.work{border-top:1px solid var(--line)}.work h2{margin:.65rem 0 1.5rem}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem}.card{border:1px solid var(--line);border-radius:1.2rem;padding:1rem;min-width:0}.card h3{margin:.9rem 0 .4rem}.visual{aspect-ratio:1.35;border-radius:.7rem;display:grid;place-items:center;font-family:Georgia,serif;font-size:clamp(2rem,6vw,5rem);background:#dcdcc7;color:#263923}.card:nth-child(2) .visual{background:#e8cbb6}.card:nth-child(3) .visual{background:#c9d9eb}.card p,.intro{color:var(--muted)}details{margin-top:1rem;border-top:1px solid var(--line);padding-top:.65rem}summary{cursor:pointer}details p{margin:.6rem 0}
+.lab{background:var(--dark);color:#f6f5ea}.lab section{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start}.stage{position:sticky;top:12vh;align-self:start;margin-top:1rem}.stage-art{background:#243e2d;aspect-ratio:1.2;border-radius:1rem;display:grid;place-items:center;overflow:clip}.orb{width:42%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle at 35% 35%,#ccf2a6 0 5px,#4a7845 6px 13px);transform:translateX(var(--pan,0px)) rotate(var(--spin,0deg))}.stage p{margin-top:.7rem}.steps article{min-height:45vh;display:grid;align-content:center;gap:.5rem;border-bottom:1px solid #668473}.steps article[aria-current="step"] h3{color:var(--green)}.steps h3{font-size:clamp(1.6rem,3vw,3rem)}.stack{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:start}.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}.tabs button{border:1px solid var(--line);background:transparent;border-radius:2rem;padding:.45rem .8rem}.tabs [aria-selected="true"]{background:var(--green);border-color:var(--ink)}footer{background:var(--green);padding-block:clamp(2rem,6vw,5rem)}footer .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap}footer h2{font-size:clamp(2rem,4vw,4rem)}
+@media(max-width:760px){.hero,.stack,.lab section{grid-template-columns:1fr;gap:2rem}.hero{min-height:0}.art{max-width:28rem;width:100%;margin:auto}.cards{grid-template-columns:1fr}.stage{top:0;margin:0;background:var(--dark);padding-bottom:.7rem;z-index:1}.stage-art{aspect-ratio:auto;height:min(25vh,12rem)}.orb{width:min(35%,8rem)}.steps article{min-height:36vh}}
+@media(max-height:450px),(prefers-reduced-motion:reduce){.stage{position:static}.orb{transform:none}.steps article{min-height:auto;padding-block:2rem}}
+.art .portrait{width:34%;height:auto;aspect-ratio:1;object-fit:cover;object-position:center 35%;border-radius:50%;position:relative;z-index:1}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header><div class="wrap"><a class="brand" href="#top">한규만</a><nav aria-label="주 메뉴"><a href="#work">프로젝트</a><a href="#lab">교통 연구</a><a href="#tools">전공과 기술</a></nav></div></header>
+<main id="main">
+<section class="wrap hero"><div class="copy"><p class="label">한규만 · 포트폴리오</p><h1>AI로 아이디어를<br>빠르게 만드는 사람</h1><p>교통공학과 산업경영공학을 공부하며, 도로에서 관찰한 문제를 데이터로 설명하고 개선안의 효과와 비용을 비교하는 데 관심을 갖고 있습니다.</p><a class="pill" href="#work">프로젝트 보기</a></div><div class="art"><span aria-hidden="true"></span><img class="portrait" src="images/profile.jpg" width="496" height="638" alt="한규만 프로필 사진"></div></section>
+<section class="wrap work" id="work"><p class="label">프로젝트</p><h2>아이디어에서 서비스로</h2><p class="intro">AI 타로카드, 의류 사이즈 추천, 지역 교통서비스를 기획했습니다.</p><div class="cards">
+<article class="card" id="ai-tarot"><div class="visual" aria-hidden="true">✦</div><h3>AI 타로카드</h3><p>카드 한 장으로 선택한 주제의 맞춤 해석을 보는 서비스입니다.</p><details><summary>기획 내용</summary><p>주제 선택, 카드 뽑기, 해석 확인, 이미지 저장과 공유의 흐름을 기획했습니다.</p></details><p><a class="pill" href="https://fiesta-figma-69293642.figma.site">AI 타로카드 열기</a></p></article>
+<article class="card"><div class="visual" aria-hidden="true">핏</div><h3>핏풀이</h3><p>체형과 선호 핏에 맞춰 옷의 사이즈를 추천하는 서비스 기획입니다.</p><details><summary>기획 내용</summary><p>구매자가 후기만으로 사이즈를 고르기 어렵다는 인터뷰에서 출발했습니다. 어깨·가슴·소매의 예상 착용감을 함께 보여주는 화면을 Figma로 설계했습니다.</p></details></article>
+<article class="card"><div class="visual" aria-hidden="true">路</div><h3>용인 원삼면 자율주행 교통서비스</h3><p>대중교통 이용의 첫 구간과 마지막 구간을 잇는 이동 서비스 기획입니다.</p><details><summary>기획 내용</summary><p>기존 버스 노선과 다른 지역의 자율주행 사례를 살펴보고 원삼면에 적용할 노선, 요금, 안전관리 방안을 제안했습니다.</p></details></article>
+</div></section>
+<div class="lab" id="lab"><section class="wrap" aria-labelledby="lab-title"><div class="stage"><p class="label">교통 연구</p><h2 id="lab-title">관찰에서 대안까지</h2><div class="stage-art" aria-hidden="true"><div class="orb"></div></div><p>스크롤하며 교통 문제를 관찰하고 분석한 과정을 살펴보세요.</p></div><div class="steps"><article><h3>현장 관찰</h3><p>양평동 교차로에서 팀원들과 저녁 6~7시 신호 24주기 동안 우회전 차량과 위반 건수를 기록했습니다.</p></article><article><h3>시나리오 분석</h3><p>판교 JC–한남 IC의 진입·진출 차량 차로 변경 구간을 KHCS로 분석했습니다. 진출부를 4차로로 늘린 시나리오에서 서비스 수준이 D에서 C로 개선됐습니다.</p></article><article><h3>개선안 제안</h3><p>양평동 교차로 관찰을 바탕으로 보행자 안전을 높이기 위한 우회전 전용 신호와 시간대별 통행 제한을 제안했습니다.</p></article></div></section></div>
+<section class="wrap stack" id="tools"><div class="copy"><p class="label">전공과 기술</p><h2>공부하고 쓰는 도구</h2></div><div><div class="tabs" role="tablist" aria-label="전공과 기술">
+<button id="layout-tab" role="tab" aria-selected="true" aria-controls="layout">전공</button><button id="motion-tab" role="tab" aria-selected="false" aria-controls="motion" tabindex="-1">데이터 분석</button><button id="access-tab" role="tab" aria-selected="false" aria-controls="access" tabindex="-1">서비스 기획</button>
+</div><p id="layout" role="tabpanel" aria-labelledby="layout-tab" tabindex="0">교통공학을 전공하고 산업경영공학을 복수전공합니다. 교통계획과 모빌리티 서비스 기획을 희망합니다.</p><p id="motion" role="tabpanel" aria-labelledby="motion-tab" tabindex="0" hidden>현장에서 교통 데이터를 수집하고 KHCS로 도로 여건에 따른 시나리오를 비교했습니다.</p><p id="access" role="tabpanel" aria-labelledby="access-tab" tabindex="0" hidden>사용자 인터뷰에서 문제를 발견하고 Figma에서 서비스 화면을 설계했습니다.</p></div></section>
+</main>
+<footer><div class="wrap"><h2>한규만</h2><a class="pill" href="#top">맨 위로</a></div></footer>
+<script>
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+function selectTab(active) {
+  for (const tab of tabs) {
+    const selected = tab === active;
+    tab.setAttribute('aria-selected', selected);
+    tab.tabIndex = selected ? 0 : -1;
+    document.getElementById(tab.getAttribute('aria-controls')).hidden = !selected;
+  }
+}
+tabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => selectTab(tab));
+  tab.addEventListener('keydown', event => {
+    const destinations = {ArrowLeft: (index + tabs.length - 1) % tabs.length, ArrowRight: (index + 1) % tabs.length, Home: 0, End: tabs.length - 1};
+    if (!Object.hasOwn(destinations, event.key)) return;
+    event.preventDefault();
+    const next = tabs[destinations[event.key]];
+    selectTab(next);
+    next.focus();
+  });
+});
+const steps = [...document.querySelectorAll('.steps article')];
+const track = document.querySelector('.steps');
+const stage = document.querySelector('.stage-art');
+const lab = document.querySelector('.lab');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let frame = 0;
+function updateMotion() {
+  frame = 0;
+  const trigger = innerHeight * .65;
+  const bounds = track.getBoundingClientRect();
+  const progress = Math.max(0, Math.min(1, (trigger - bounds.top) / bounds.height));
+  const active = Math.min(steps.length - 1, Math.floor(progress * steps.length));
+  const pan = reducedMotion.matches ? 0 : (progress - .5) * stage.clientWidth * .48;
+  stage.style.setProperty('--pan', pan.toFixed(2) + 'px');
+  stage.style.setProperty('--spin', progress * 125 + 'deg');
+  lab.dataset.activeIndex = String(active);
+  lab.dataset.pan = pan.toFixed(2);
+  steps.forEach((step, index) => {
+    if (index === active) step.setAttribute('aria-current', 'step');
+    else step.removeAttribute('aria-current');
+  });
+}
+function scheduleMotion() {
+  if (!frame) frame = requestAnimationFrame(updateMotion);
+}
+addEventListener('scroll', scheduleMotion, {passive:true});
+addEventListener('resize', scheduleMotion);
+reducedMotion.addEventListener('change', scheduleMotion);
+updateMotion();
+</script>
+</body>
+</html>
